@@ -18,10 +18,10 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `hospital_db`
+-- Database: `citygeneral`
 --
-CREATE DATABASE IF NOT EXISTS `hospital_db`;
-USE `hospital_db`;
+CREATE DATABASE IF NOT EXISTS `citygeneral`;
+USE `citygeneral`;
 
 -- --------------------------------------------------------
 
@@ -45,9 +45,7 @@ CREATE TABLE `patient_records` (
 INSERT INTO `patient_records` (`record_id`, `patient_id`, `record_date`, `diagnosis`, `treatment`, `notes`) VALUES
 (1, 1, '2017-08-13', 'Influenza', 'Antiviral medications', 'rest, fluids., Monitor for complications, especially in high-risk patients.'),
 (5, 3, '2019-12-22', 'HIV/AIDS', 'Antiretroviral therapy (ART) for life.', 'Regular monitoring of viral load and CD4 counts; address comorbid conditions.'),
-(6, 4, '2017-08-21', 'Malaria', 'Antimalarial drugs, supportive care.', 'Treatment choice depends on parasite type and drug resistance.'),
 (7, 5, '2022-01-16', 'Diabetes Mellitus', 'Lifestyle changes, blood sugar monitoring, insulin or oral hypoglycemics.', 'Regular check-ups for complications; patient education on foot care and diet.'),
-(8, 6, '2018-02-27', 'Hypertension (High Blood Pressure)', 'Lifestyle modifications, antihypertensive medications.', 'Monitor for medication side effects; encourage regular physical activity.'),
 (9, 7, '2019-10-05', 'Coronary Artery Disease', 'Lifestyle changes, medications, possibly procedures like angioplasty or bypass surgery.', 'Stress importance of smoking cessation and diet; monitor for symptoms of heart failure.'),
 (10, 8, '2021-04-16', 'Stroke', 'Acute management (thrombolysis), rehabilitation.', 'Focus on prevention of future strokes; manage risk factors.'),
 (11, 9, '2019-07-02', 'Alzheimers Disease', 'Symptomatic treatments, caregiver support.', 'Address safety concerns, cognitive and behavioral symptoms.'),
